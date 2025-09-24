@@ -24,3 +24,33 @@ This project visualizes the Sun, planets, Moon, and stars in an interactive 3D e
 ---
 
 ## 📂 Project Structure
+Orbit-Explorer/
+│── public/
+│ └── textures/ # Planet & star textures
+│── src/
+│ ├── main.js # Main entry point
+│ ├── planets.js # Helper for creating planets
+│ └── styles.css # Basic styles
+│── index.html
+│── package.json
+│── README.md
+
+1. Clone the repo:
+   ```bash
+   git clone https://github.com/Mukesh-Kalva/Orbit-Explorer.git
+   cd Orbit-Explorer
+Install dependencies:
+
+bash
+Copy code
+npm install
+Run the dev server:
+
+bash
+Copy code
+npm run dev
+Open in browser:
+
+arduino
+Copy code
+http://localhost:5173/
